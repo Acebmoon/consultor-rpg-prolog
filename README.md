@@ -29,7 +29,7 @@ ficha(bjorn).
 
 ## Equipe
 
-- [Ace](https://github.com/Acebmoon)
+- [Pedro (Ace)](https://github.com/Acebmoon)
 - [Ícaro](https://github.com/Bakuu2020)
 - [Elliot](https://github.com/elliotgoes)
 - [Luana](https://github.com/Luanalaurenw)
